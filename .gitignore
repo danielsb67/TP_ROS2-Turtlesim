@@ -1,0 +1,11 @@
+build/
+install/
+log/
+.vscode/
+__pycache__/
+*.pyc
+*.db3
+figures_rapport/
+*.png
+*.jpg
+*.jpeg
